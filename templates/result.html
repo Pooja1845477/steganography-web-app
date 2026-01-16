@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Decoded Message</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🔓 Decoded Message</h1>
+
+    <div class="section">
+        <p><strong>{{ message }}</strong></p>
+    </div>
+
+    <div style="text-align:center;">
+        <a href="/">
+            <button>Go Back</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
